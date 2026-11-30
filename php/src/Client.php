@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'date' => ['type' => 'string', 'required' => false, 'format' => 'date'],
+        'date' => ['type' => 'string', 'required' => false, 'format' => 'datetime'],
         'time' => ['type' => 'string', 'required' => false, 'format' => 'time'],
         'timezone' => ['type' => 'string', 'required' => false, 'format' => 'timezone'],
         'lat' => ['type' => 'number', 'required' => true, 'min' => -90, 'max' => 90],
