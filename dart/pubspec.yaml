@@ -1,6 +1,6 @@
 name: apiverve_planetpositions
 description: "Planet Positions locates solar system bodies for any observer coordinates on Earth. It checks if the sun, moon, or planets sit below the horizon, while paid plans add celestial coordinates and distance."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/planetpositions?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/planetpositions-api/tree/main/dart
 

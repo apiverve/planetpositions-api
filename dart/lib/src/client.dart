@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/planetpositions?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [date] - The date to get planetary position data for (MM-DD-YYYY) [format: date]
-/// * [time] - The time of day for the calculation (HH:mm format, 24-hour), read as UTC unless timezone is given. Defaults to 00:00 if not provided [format: time]
+/// * [date] - The date to get planetary position data for (MM-DD-YYYY). An ISO date-time such as 2026-11-17T20:00:00 is also accepted and supplies the time; with Z or an offset it is read as that exact instant [format: datetime]
+/// * [time] - The time of day for the calculation (HH:mm, 24-hour; HH:mm:ss and 12-hour times such as 9:00 PM are also accepted, seconds are ignored), read as UTC unless timezone is given. Defaults to 00:00 if not provided [format: time]
 /// * [timezone] - IANA timezone to read the date and time in, such as America/Los_Angeles. Defaults to UTC [format: timezone]
 /// * [lat] (required) - The latitude of the observer [min: -90, max: 90]
 /// * [lon] (required) - The longitude of the observer [min: -180, max: 180]
@@ -63,7 +63,7 @@ class PlanetpositionsClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'date': ValidationRule(type: 'string', required: false, format: 'date'),
+    'date': ValidationRule(type: 'string', required: false, format: 'datetime'),
     'time': ValidationRule(type: 'string', required: false, format: 'time'),
     'timezone': ValidationRule(type: 'string', required: false, format: 'timezone'),
     'lat': ValidationRule(type: 'number', required: true, min: -90, max: 90),
