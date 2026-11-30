@@ -11,13 +11,13 @@ namespace APIVerve.API.PlanetPositions
     public class PlanetPositionsQueryOptions
     {
         /// <summary>
-        /// The date to get planetary position data for (MM-DD-YYYY)
+        /// The date to get planetary position data for (MM-DD-YYYY). An ISO date-time such as 2026-11-17T20:00:00 is also accepted and supplies the time; with Z or an offset it is read as that exact instant
         /// </summary>
         [JsonProperty("date")]
         public string Date { get; set; }
 
         /// <summary>
-        /// The time of day for the calculation (HH:mm format, 24-hour), read as UTC unless timezone is given. Defaults to 00:00 if not provided
+        /// The time of day for the calculation (HH:mm, 24-hour; HH:mm:ss and 12-hour times such as 9:00 PM are also accepted, seconds are ignored), read as UTC unless timezone is given. Defaults to 00:00 if not provided
         /// </summary>
         [JsonProperty("time")]
         public string Time { get; set; }

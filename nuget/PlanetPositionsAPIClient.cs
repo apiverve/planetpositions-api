@@ -67,7 +67,7 @@ namespace APIVerve.API.PlanetPositions
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "date", new ValidationRule { Type = "string", Required = false, Format = "date" } },
+            { "date", new ValidationRule { Type = "string", Required = false, Format = "datetime" } },
             { "time", new ValidationRule { Type = "string", Required = false, Format = "time" } },
             { "timezone", new ValidationRule { Type = "string", Required = false, Format = "timezone" } },
             { "lat", new ValidationRule { Type = "number", Required = true, Min = -90, Max = 90 } },
